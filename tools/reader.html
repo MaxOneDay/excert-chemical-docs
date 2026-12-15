@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<meta name="referrer" content="no-referrer">
+<title>ЭКСЕРТ · Документы на химическую продукцию</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#101214;--muted:#535c65;--line:#d8dde1;--gold:#ffcf0f;--back:#f3f4f5;--blue:#115587}
+body{margin:0;color:var(--ink);background:var(--back);font:16px/1.53 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+button,input,select{font:inherit;color:inherit}
+button,a,select{touch-action:manipulation}
+button,select{cursor:pointer}
+button{background:transparent;border:0;padding:0;text-align:left}
+a{color:var(--blue);text-underline-offset:.19em;text-decoration-thickness:1px;overflow-wrap:anywhere}
+:focus-visible{outline:3px solid #1564b6;outline-offset:3px}
+[hidden]{display:none!important}
+.wrap{width:min(1320px,94%);margin:auto}
+header{background:var(--ink);color:#fff}
+header .wrap,.head,.buttons,.tags,.top,.nav{display:flex;align-items:center;gap:14px}
+header .wrap{min-height:72px;justify-content:space-between}
+header a{color:white;text-decoration:none;font-size:14px;font-weight:600}
+.word{display:flex;align-items:center;gap:10px;letter-spacing:.07em;font-weight:850;font-size:21px}
+.word svg{width:32px;height:32px}
+.head{justify-content:space-between;gap:18px;margin:30px 0 22px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(26px,3vw,42px);letter-spacing:-.044em;line-height:1.09}
+h2{font-size:clamp(25px,2.55vw,37px);letter-spacing:-.035em;line-height:1.15;margin-bottom:18px}
+h3{font-size:19px;margin-top:26px;line-height:1.32;letter-spacing:-.015em}
+p+p{margin-top:12px}
+.small,.note,small{font-size:14px;color:var(--muted)}
+.meta{font:600 12px/1.4 ui-monospace,monospace;letter-spacing:.055em;text-transform:uppercase;color:var(--muted)}
+.nav{gap:6px;flex-wrap:wrap;padding:6px;background:#e3e6e9;width:fit-content;border-radius:11px}
+.nav button{padding:9px 15px;border-radius:7px;font-size:14px;font-weight:650}
+.nav [aria-pressed=true]{background:#fff;box-shadow:0 1px 4px #1112}
+main{display:grid;grid-template-columns:minmax(285px,32%) minmax(0,1fr);gap:24px;align-items:start;margin-top:20px}
+aside,article{background:white;border:1px solid var(--line);border-radius:15px;min-width:0}
+aside{padding:18px 16px;position:sticky;top:14px}
+label{font-size:14px;font-weight:650;display:block;margin:0 0 6px}
+input,select{width:100%;background:white;border:1px solid #b4bbc0;border-radius:8px;padding:10px 12px;min-height:46px}
+select{font-size:15px;text-overflow:ellipsis}
+#filters{margin-top:13px}
+#reset{font-size:13px;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.top{justify-content:space-between;margin:18px 1px 10px}
+#choices{overflow:auto;max-height:max(230px,calc(100vh - 313px));scrollbar-width:thin;padding:4px}
+#choices button{display:grid;grid-template-columns:27px 1fr;gap:5px;padding:14px 10px;line-height:1.4;border:1px solid transparent;border-bottom:1px solid var(--line);width:100%;font-size:15px;font-weight:600;overflow-wrap:anywhere}
+#choices button:hover{background:#f5f6f8}
+#choices button[aria-current=true]{background:#fff5cd;border:1px solid #e4bf30;border-radius:8px;color:#15130a}
+#choices small{font-size:12px;font-weight:450;display:block;margin-top:4px}
+#choices .n{font:500 12px/1.9 ui-monospace,monospace;color:#61666c}
+article{padding:clamp(22px,3.3vw,46px);overflow-wrap:anywhere;scroll-margin-top:14px}
+.tags{justify-content:space-between;margin-bottom:20px;flex-wrap:wrap;gap:8px}
+.tag{background:var(--ink);color:#fff;border-radius:5px;padding:5px 10px;font-size:12px;font-weight:700}
+.lead{font-size:clamp(17px,1.55vw,20px);line-height:1.55;letter-spacing:-.01em}
+.buttons{flex-wrap:wrap;gap:12px;margin-top:20px}
+.cta,.plain{display:inline-block;padding:11px 16px;line-height:1.35;border-radius:8px;font-weight:670;font-size:15px;text-decoration:none;color:var(--ink)}
+.cta{background:var(--gold)}
+.cta:hover{background:#ffdd55}
+.plain{background:white;border:1px solid #abb3bb}
+.plain:hover{background:#f4f5f5}
+ul,ol{margin:12px 0 0;padding-left:24px}
+li{margin-bottom:.65em;padding-left:4px}
+ol li::marker{color:#687078;font-weight:650}
+.detail{color:var(--blue);text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.limit{border-left:4px solid var(--gold);padding:12px 17px;background:#fff9e4;margin-top:22px}
+.brief{background:var(--back);border-radius:10px;padding:18px 20px;margin:12px 0 10px}
+details{margin-top:24px;padding-top:15px;border-top:1px solid var(--line)}
+summary{font-weight:650;cursor:pointer}
+footer{margin:25px auto 38px!important;display:flex;justify-content:space-between;gap:20px}
+#back{font-weight:630;color:#394856;font-size:14px;display:inline-block;margin:0 0 24px}
+#empty{padding:10px 4px}
+@media(max-width:960px){.head{align-items:flex-start;flex-direction:column}main{gap:15px}}
+@media(max-width:760px){
+.wrap{width:min(94%,620px)}header .wrap{min-height:60px}header a{font-size:13px}.word{font-size:18px}.word svg{width:26px}
+.head{margin:22px 0 14px;gap:15px}.nav{width:100%;gap:3px}.nav button{flex:1;padding:9px 4px;text-align:center;font-size:13px}main{display:block;margin-top:0}aside{position:static;margin-bottom:14px;padding:14px}#choices{max-height:210px}article{padding:21px 18px}.buttons>*{width:100%;text-align:center}.tags{margin-bottom:14px}footer{display:block}footer span{display:block;margin-top:10px}.top{margin-top:13px}#filters{margin-top:9px}#choices button{font-size:14px;padding:10px 7px}
+}
+@media print{
+body{background:white;color:black;font-size:11pt}header,aside,.nav,.buttons,#back,.head .small{display:none!important}
+.wrap{width:100%}main{display:block}article{padding:0;border:0}h1{font-size:13pt}h2{font-size:19pt}h3{font-size:14pt;break-after:avoid}.tag{color:black;background:white;padding:0}
+a,.detail{color:black;text-decoration:none}li,.limit,.brief{break-inside:avoid}footer{font-size:10pt}details{display:block}details>ul{display:block!important}
+}
+</style></head>
+<body>
+<header><div class="wrap">
+<div class="word"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="#ffcf0f" d="m18 0 16 9v18l-16 9L2 27V9Z"/><path d="m10 18 6 6 11-12" stroke="#101214" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/></svg>ЭКСЕРТ</div>
+<a id="ask" href="https://excert-pro.ru/about/contacts/">Задать вопрос ↗</a>
+</div></header>
+<div class="wrap">
+<div class="head">
+<div><h1>Документы на химическую продукцию</h1><p class="small" id="meta"></p></div>
+<div class="nav" role="group" aria-label="Раздел справочника">
+<button type="button" data-group="c" aria-pressed="true">Ситуации</button>
+<button type="button" data-group="d" aria-pressed="false">Документы</button>
+<button type="button" data-group="n" aria-pressed="false">16 разделов</button>
+</div></div>
+<noscript>Для поиска включите JavaScript. Те же сведения доступны без скриптов в файлах README.md, sections.md, cases и documents.</noscript>
+<main>
+<aside aria-label="Поиск">
+<label for="q">Что вы хотите узнать?</label>
+<input id="q" type="search" placeholder="Например, СГР или шампунь" autocomplete="off" maxlength="100">
+<div id="filters"><label for="market">Рынок</label><select id="market"></select></div>
+<div class="top"><span class="small" id="count" aria-live="polite"></span><button id="reset" type="button">Сбросить</button></div>
+<p id="empty" class="small" hidden>Сократите запрос или выберите другой раздел.</p>
+<div id="choices" aria-label="Результаты"></div>
+</aside>
+<article id="card" aria-labelledby="headline" tabindex="-1"></article>
+</main>
+</div>
+<footer class="wrap small"><span>ЭКСЕРТ · excert-pro.ru · <a id="original" href="https://excert-pro.ru/">Первоисточник</a></span><span>Поиск работает локально. До поставки проверьте действующие требования.</span></footer>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+'use strict';
+const x=JSON.parse(document.getElementById('data').textContent);
+const $=s=>document.getElementById(s);
+const {d,c,p,t,n,s}=x;
+const sets={d,c,n:Object.fromEntries(n.map(row=>[String(row.number),row]))};
+const tabs=[...document.querySelectorAll('[data-group]')];
+@@SEARCH@@
+const {norm,results}=createSearchIndex(sets);
+const esc=v=>String(v).replace(/[&<>"']/g,a=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[a]));
+const safe=a=>{const u=new URL(a);if(u.protocol!=='https:'||u.username||u.password)throw Error('Invalid link');return u};
+function go(id,part){
+ const u=safe(t[id].url);
+ u.search=new URLSearchParams({utm_source:p.channel,utm_medium:'referral',utm_campaign:'chemical_docs',utm_content:'reader-'+part});
+ return u.href
+}
+const a=(url,text,cls='')=>'<a class="'+cls+'" rel="noreferrer noopener" href="'+esc(safe(url).href)+'">'+esc(text)+'</a>';
+const list=(arr,tag='ul')=>'<'+tag+'>'+arr.map(v=>'<li>'+v+'</li>').join('')+'</'+tag+'>';
+const title=(kind,r)=>kind==='c'?r.question:kind==='d'?r.title:r.ru;
+const date=p.reviewed.split('-').reverse().join('.');
+let group='c',chosen='',previous=null;
+$('ask').href=go('contact','contact');
+$('original').href=safe(p.repository).href;
+$('original').textContent='Справочник на GitHub';
+$('meta').textContent='Проверено '+date+' · Поиск по ситуациям, документам и разделам ПБ и SDS';
+function updateMarkets(){
+ const options=[...new Set(Object.values(sets[group]).map(o=>o.market).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru'));
+ $('filters').hidden=group==='n';
+ $('market').innerHTML='<option value="">Все рынки</option>'+options.map(i=>'<option>'+esc(i)+'</option>').join('')
+}
+function render(focus=false){
+ const m=$('market').value,q=norm($('q').value);
+ tabs.forEach(tab=>tab.setAttribute('aria-pressed',String(group===tab.dataset.group)));
+ const rows=results(group,m,q);
+ if(!rows.some(([id])=>id===chosen))chosen=rows[0]?.[0]||'';
+ $('count').textContent='Найдено '+rows.length+' из '+Object.keys(sets[group]).length;
+ $('empty').hidden=Boolean(rows.length);
+ $('choices').innerHTML=rows.map(([id,r],i)=>'<button type="button" data-id="'+esc(id)+'" aria-current="'+(id===chosen)+'"><span class="n">'+String(r.number||i+1).padStart(2,'0')+'</span><span>'+esc(title(group,r))+'<small>'+esc(r.market||r.en)+'</small></span></button>').join('');
+ const box=$('card');
+ if(!chosen){
+  box.innerHTML='<h2 id="headline">Уточните запрос</h2><p>Попробуйте название документа, товар или страну. Примеры — «ПБ», «моющее средство», «Турция».</p><div class="buttons">'+a(go('contact','other'),'Спросить ЭКСЕРТ ↗','cta')+'</div>';return
+ }
+ const r=sets[group][chosen];
+ let out=(previous?'<button id="back" type="button">← Вернуться к ситуации</button>':'')+
+ '<div class="tags"><span class="tag">'+esc(r.market||'ПБ и SDS')+'</span><span class="meta">'+esc(r.topic||(r.number?'Раздел '+r.number:'Справка'))+'</span></div><h2 id="headline">'+esc(title(group,r))+'</h2>';
+ if(group==='d')out+='<p><strong>'+esc(r.question)+'</strong></p>';
+ if(group==='n'){
+  out+='<p lang="en" class="small">'+esc(r.en)+'</p><h3>Что проверить</h3><p>'+esc(r.question)+'</p><div class="limit"><b>Запросите уточнение</b><br>'+esc(r.red_flag)+'</div><h3>Проверка редакции</h3><p>Уточните страну, требования и дату документа. В этой таблице смысл разделов дан сокращённо. Это не готовый паспорт.</p><div class="buttons">'+a(go('pb','section-pb'),'ПБ по ГОСТ ↗','cta')+a(go('sds','section-sds'),'SDS для экспорта ↗','plain')+'</div>'
+ }else{
+  out+='<p class="lead">'+esc(r.answer)+'</p><div class="buttons">'+a(go(r.service,group+'-'+chosen),t[r.service].label+' ↗','cta')+'<button type="button" class="plain" data-print>Распечатать</button></div>';
+  if(group==='c'){
+   out+='<h3>'+esc(r.alternative)+'</h3>'+list(r.steps.map(item=>'<button class="detail" type="button" data-doc="'+esc(item.document)+'">'+esc(d[item.document].title)+'</button> — '+esc(item.text)),'ol')
+  }else{
+   out+='<h3>Что запросить</h3>'+list(r.inputs.map(esc))+'<h3>Как проверить</h3>'+list(r.check.map(esc),'ol')
+  }
+  out+='<div class="limit"><b>Когда нужно уточнение</b><br>'+esc(r.stop)+'</div>';
+  if(group==='c')out+='<h3>Что написать специалисту</h3><p class="brief">'+esc(r.brief)+'</p><p class="note">Для первого обращения достаточно названия и назначения. Не публикуйте формулу или сканы документов в открытом доступе.</p><div class="buttons">'+a(go('contact','brief-'+chosen),'Связаться с ЭКСЕРТ ↗','plain')+'</div>';
+  else out+='<h3>Пример</h3><p>'+esc(r.example)+'</p>'
+ }
+ const refs=r.refs||['PB07','SDS20','GHS','USD'];
+ out+='<details><summary>Источники и пункты проверки · '+refs.length+'</summary>'+list(refs.map(id=>a(s[id].url,s[id].title)+'<div class="note">'+esc(s[id].publisher)+'. '+esc(s[id].locator)+'</div>'))+'</details>';
+ box.innerHTML=out;
+ if(focus){box.focus({preventScroll:true});box.scrollIntoView({block:'start'})}
+}
+function reset(groupName){
+ group=groupName;chosen='';previous=null;$('q').value='';$('choices').scrollTop=0;updateMarkets();render()
+}
+tabs.forEach(b=>b.addEventListener('click',()=>reset(b.dataset.group)));
+$('q').addEventListener('input',()=>{previous=null;chosen='';$('choices').scrollTop=0;render()});
+$('market').addEventListener('change',()=>{previous=null;chosen='';$('choices').scrollTop=0;render()});
+$('reset').addEventListener('click',()=>{reset(group);$('q').focus()});
+$('choices').addEventListener('click',e=>{
+ const b=e.target.closest('[data-id]');if(!b)return;
+ previous=null;chosen=b.dataset.id;render(true)
+});
+$('card').addEventListener('click',e=>{
+ if(e.target.closest('[data-print]')){window.print();return}
+ if(e.target.closest('#back')&&previous){
+  const last=previous;previous=null;group='c';chosen=last.id;$('q').value=last.query;updateMarkets();$('market').value=last.market;render(true);$('choices').scrollTop=last.top;return
+ }
+ const b=e.target.closest('[data-doc]');if(!b)return;
+ previous={id:chosen,query:$('q').value,market:$('market').value,top:$('choices').scrollTop};
+ group='d';chosen=b.dataset.doc;$('q').value='';updateMarkets();render(true);
+ const active=$('choices').querySelector('[aria-current=true]');if(active)$('choices').scrollTop=active.offsetTop-$('choices').offsetTop;
+ if(window.innerWidth<=760)$('card').scrollIntoView({block:'start'})
+});
+let wasOpen=false;
+window.addEventListener('beforeprint',()=>{const el=document.querySelector('details');if(el){wasOpen=el.open;el.open=true}});
+window.addEventListener('afterprint',()=>{const el=document.querySelector('details');if(el)el.open=wasOpen});
+updateMarkets();render()
+</script>
+</body>
+</html>

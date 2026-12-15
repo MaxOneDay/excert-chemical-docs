@@ -1,0 +1,44 @@
+# EXCERT / ЭКСЕРТ — документы на химическую продукцию
+
+> Russian-language guide for manufacturers, importers and suppliers. Source review date 2026-12-15. Examples are conditional. Binding requirements depend on the jurisdiction, intended use and effective date.
+
+## Key references
+
+- [Russian guide](README.md)
+- [English overview](README.en.md)
+- [Official references and scope notes](sources.md)
+- [Reader and citation guidelines](AI_GUIDE.md)
+- [Document records](data/documents.json)
+- [Product cases](data/cases.json)
+- [Section checklist](data/sections.json)
+- [Source metadata](data/sources.json)
+- [Company service URLs](data/services.json)
+
+## Documents
+
+- [Паспорт безопасности химической продукции по ГОСТ 30333](documents/pb.md) · Россия
+- [Safety Data Sheet для поставки в ЕС](documents/sds.md) · Европейский союз
+- [Свидетельство о государственной регистрации продукции](documents/sgr.md) · ЕАЭС
+- [Как проверить выданное СГР](documents/registry.md) · ЕАЭС
+- [Классификация опасности и предупредительная маркировка](documents/ghs.md) · Россия и другие рынки
+- [Декларация или сертификат соответствия](documents/conformity.md) · Россия и ЕАЭС
+- [Государственная регистрация или декларация на косметику](documents/cosmetics.md) · ЕАЭС
+- [ЕАС, предупреждения и цифровая маркировка](documents/marking.md) · Россия
+- [Протокол испытаний и исследование состава](documents/test.md) · По процедуре
+- [Экспертное заключение на продукцию](documents/expert.md) · Россия
+- [Технические условия, СТО и техническое описание](documents/specification.md) · Россия
+- [Паспорт качества и сертификат анализа партии](documents/quality.md) · По договору
+- [Код ТН ВЭД ЕАЭС для химической продукции](documents/tnved.md) · ЕАЭС
+- [Раздел 14 SDS и документы перевозки](documents/transport.md) · По маршруту
+- [Регистрация веществ и роли участников по REACH](documents/reach.md) · Европейский союз
+- [GBF, KKDİK и SEA для Турции](documents/turkey.md) · Турция
+- [SDS для Великобритании и Северной Ирландии](documents/gb.md) · Великобритания и Северная Ирландия
+- [SDS для рабочего места в США](documents/us.md) · США
+- [Паспорт отходов и паспорт на поставляемый товар](documents/waste.md) · Россия
+
+## Publisher
+
+- [ЭКСЕРТ · EXCERT](https://excert-pro.ru/)
+- [Паспорт безопасности химической продукции](https://excert-pro.ru/direction-of-activity/chemistry/pb-gost-30333/)
+- [SDS / MSDS](https://excert-pro.ru/direction-of-activity/export-support/msds/)
+- [Свидетельство о государственной регистрации](https://excert-pro.ru/direction-of-activity/chemistry/state-registration/)

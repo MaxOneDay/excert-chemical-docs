@@ -1,0 +1,90 @@
+{
+  "chemistry": {
+    "label": "Документы на химическую продукцию",
+    "url": "https://excert-pro.ru/direction-of-activity/chemistry/"
+  },
+  "pb": {
+    "label": "Подготовить ПБ по ГОСТ 30333",
+    "url": "https://excert-pro.ru/direction-of-activity/chemistry/pb-gost-30333/"
+  },
+  "sds": {
+    "label": "Заказать SDS для страны поставки",
+    "url": "https://excert-pro.ru/direction-of-activity/export-support/msds/"
+  },
+  "sgr": {
+    "label": "Разобраться с оформлением СГР",
+    "url": "https://excert-pro.ru/direction-of-activity/chemistry/state-registration/"
+  },
+  "lab": {
+    "label": "Подобрать исследования и испытания",
+    "url": "https://excert-pro.ru/direction-of-activity/chemistry/analysis/"
+  },
+  "ghs": {
+    "label": "Проверить классификацию и маркировку по СГС",
+    "url": "https://excert-pro.ru/direction-of-activity/chemistry/sgs-examination/"
+  },
+  "reach": {
+    "label": "Разобрать поставку в ЕС по REACH",
+    "url": "https://excert-pro.ru/direction-of-activity/export-support/reach/"
+  },
+  "kkdik": {
+    "label": "Проверить требования KKDİK для Турции",
+    "url": "https://excert-pro.ru/direction-of-activity/export-support/kkdik/"
+  },
+  "sea": {
+    "label": "Обсудить требования SEA в Турции",
+    "url": "https://excert-pro.ru/direction-of-activity/export-support/sea-reporting/"
+  },
+  "tu": {
+    "label": "Разработать ТУ или СТО",
+    "url": "https://excert-pro.ru/direction-of-activity/standards/specification/"
+  },
+  "waste": {
+    "label": "Обсудить паспорт отходов",
+    "url": "https://excert-pro.ru/direction-of-activity/ecology/waste-passport/"
+  },
+  "oil": {
+    "label": "Проверить область ТР ТС 030/2012",
+    "url": "https://excert-pro.ru/direction-of-activity/standards/trts/trts-030/"
+  },
+  "paint": {
+    "label": "Подобрать документы для лакокрасочной продукции",
+    "url": "https://excert-pro.ru/solutions/paints/"
+  },
+  "reagent": {
+    "label": "Проверить комплект на реагент",
+    "url": "https://excert-pro.ru/solutions/chemicals/"
+  },
+  "agro": {
+    "label": "Обсудить документы для агрохимии",
+    "url": "https://excert-pro.ru/solutions/agrochemicals/"
+  },
+  "market": {
+    "label": "Проверить документы для маркетплейса",
+    "url": "https://excert-pro.ru/solutions/marketplaces/"
+  },
+  "tnved": {
+    "label": "Проверить код ТН ВЭД по номенклатуре",
+    "url": "https://excert-pro.ru/regs/tn-ved/"
+  },
+  "norms": {
+    "label": "Найти действующую редакцию документа",
+    "url": "https://excert-pro.ru/regs/documents/"
+  },
+  "household": {
+    "label": "Разобрать продажу бытовой химии в России",
+    "url": "https://excert-pro.ru/articles/household-chemicals-documents-russia/"
+  },
+  "cosmetics": {
+    "label": "Проверить документы на косметику",
+    "url": "https://excert-pro.ru/articles/cosmetics-documents-russia/"
+  },
+  "delivery": {
+    "label": "Сверить документы перед поставкой",
+    "url": "https://excert-pro.ru/articles/document-check-before-supply/"
+  },
+  "contact": {
+    "label": "Задать вопрос специалисту ЭКСЕРТ",
+    "url": "https://excert-pro.ru/about/contacts/"
+  }
+}

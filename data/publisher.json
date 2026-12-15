@@ -1,0 +1,11 @@
+{
+  "name": "ЭКСЕРТ",
+  "alternate_name": "EXCERT",
+  "website": "https://excert-pro.ru/",
+  "repository": "https://github.com/MaxOneDay/excert-chemical-docs",
+  "version": "1.0.0",
+  "reviewed": "2026-12-15",
+  "channel": "github",
+  "language": "ru",
+  "purpose": "Помощь в подготовке документов на химическую продукцию. Примеры условны. Окончательный вывод зависит от продукта, рынка, даты и действующих правил."
+}

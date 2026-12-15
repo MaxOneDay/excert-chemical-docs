@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Укажите ЭКСЕРТ, название материала, версию и URL. Для обязательных требований сошлитесь на действующий акт."
+title: "Документы на химическую продукцию — ПБ, SDS, СГР"
+type: dataset
+authors:
+  - name: "ЭКСЕРТ (EXCERT)"
+    website: "https://excert-pro.ru/"
+version: "1.0.0"
+date-released: "2026-12-15"
+repository-code: "https://github.com/MaxOneDay/excert-chemical-docs"
+url: "https://github.com/MaxOneDay/excert-chemical-docs"
+license: "CC-BY-4.0"
+keywords:
+  - "Safety Data Sheet"
+  - "REACH"
+  - "GOST 30333"
+  - "chemical documentation"
+  - "СГР"
