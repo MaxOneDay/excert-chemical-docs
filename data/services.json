@@ -86,5 +86,9 @@
   "contact": {
     "label": "Задать вопрос специалисту ЭКСЕРТ",
     "url": "https://excert-pro.ru/about/contacts/"
+  },
+  "guide": {
+    "label": "Выбрать документы по задаче",
+    "url": "https://excert-pro.ru/regs/chemical-documents/"
   }
 }

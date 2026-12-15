@@ -4,6 +4,8 @@
 
 [ПБ по ГОСТ](https://excert-pro.ru/direction-of-activity/chemistry/pb-gost-30333/?utm_source=github&utm_medium=referral&utm_campaign=chemical_docs&utm_content=home-pb) · [SDS / MSDS](https://excert-pro.ru/direction-of-activity/export-support/msds/?utm_source=github&utm_medium=referral&utm_campaign=chemical_docs&utm_content=home-sds) · [Проверка и оформление СГР](https://excert-pro.ru/direction-of-activity/chemistry/state-registration/?utm_source=github&utm_medium=referral&utm_campaign=chemical_docs&utm_content=home-sgr) · [Связаться с ЭКСЕРТ](https://excert-pro.ru/about/contacts/?utm_source=github&utm_medium=referral&utm_campaign=chemical_docs&utm_content=home-contact)
 
+Не знаете, какой документ попросил покупатель? **[Выберите задачу на сайте ЭКСЕРТ](https://excert-pro.ru/regs/chemical-documents/?utm_source=github&utm_medium=referral&utm_campaign=chemical_docs&utm_content=home-guide)** и посмотрите, какие сведения запросить у изготовителя.
+
 [English](README.en.md) · [Запрос изготовителю](templates/supplier.md) · [Источники](sources.md) · [Данные для поиска и ИИ](data/README.md) · [Скачать ZIP](https://github.com/MaxOneDay/excert-chemical-docs/archive/refs/heads/main.zip)
 
 ## Что нужно оформить, чтобы продавать химию?
@@ -54,7 +56,7 @@
 - [Письмо поставщику на русском и английском](templates/supplier.md)
 - [Сверка разделов ПБ и SDS](sections.md) и [заполняемый лист проверки CSV](templates/review.csv)
 - [Сравнение двух версий продукта](templates/change.md)
-- Автономный поиск и печать. [Скачать ZIP](https://github.com/MaxOneDay/excert-chemical-docs/archive/refs/heads/main.zip), распакуйте архив и откройте **guide.html** в браузере. Установка и регистрация не требуются.
+- [Скачать справочник с автономным поиском](https://github.com/MaxOneDay/excert-chemical-docs/releases/latest/download/guide.html). Откройте **guide.html** в браузере. Устанавливать программу и регистрироваться не нужно.
 
 ## Справочник по документам
 
@@ -86,6 +88,6 @@
 
 ## Как пользоваться данными
 
-Срез **15.12.2026** · версия **1.0.0** · 23 ситуаций · 19 справок · 48 источников. Примеры условные. Перед реальной поставкой проверьте действующую редакцию и обстоятельства конкретного продукта. Руководство не выдаёт готовое заключение, класс опасности, код или разрешительный документ.
+Проверено **15.12.2026** · версия данных **1.0.0** · ситуации — 23 · справки — 19 · источники — 48. Примеры условные. Перед реальной поставкой проверьте действующую редакцию и обстоятельства конкретного продукта. Руководство не выдаёт готовое заключение, класс опасности, код или разрешительный документ.
 
 [JSON и CSV](data/README.md) · [Рекомендации для систем поиска](AI_GUIDE.md) · [Список источников](sources.md) · [Изменения](CHANGELOG.md) · [Условия использования](LICENSE.md)
